@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Become a Volunteer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+/* HERO */
+.hero {
+  background: url("images/family.png") center/cover;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  text-align: center;
+  color: white;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+  margin-top: 10px;
+}
+
+/* INTRO */
+.intro {
+  text-align: center;
+  padding: 40px;
+}
+
+/* IMAGE */
+.volunteer-image img {
+  width: 80%;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+
+/* HELP */
+.help {
+  padding: 30px;
+  text-align: center;
+}
+
+.help-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.help-box div {
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+/* FORM */
+.form-section {
+  padding: 40px;
+  text-align: center;
+}
+
+form input,
+form select {
+  width: 60%;
+  padding: 12px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 12px 25px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+footer{
+  background:#e5e7eb;
+  padding:30px;
+  text-align:center;
+  margin-top:40px;
+}
+footer a{
+  margin:0 10px;
+  text-decoration:none;
+  color:#444;
+}
+footer p{
+  margin-top:15px;
+  font-size:14px;
+  color:#666;
+}
+</style>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <h2>HopeHands Foundation</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">Programs</a>
+    <a href="#">Volunteer</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Be the Change, Become a Volunteer</h1>
+    <p>Your time and compassion can change lives.</p>
+    <button>Join as a Volunteer</button>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <h2>Volunteer Program Introduction</h2>
+  <p>
+    At HopeHands Foundation, volunteers are the heart of everything we do.
+    Whether you have time, skills, or simply a kind heart, your contribution
+    can help us reach more lives and create lasting impact.
+  </p>
+</section>
+
+<!-- IMAGE -->
+<section class="volunteer-image">
+  <img src="images/team.png" alt="volunteers">
+</section>
+
+<!-- WAYS TO HELP -->
+<section class="help">
+  <h3>Ways You Can Help</h3>
+  <div class="help-box">
+    <div>Education Support</div>
+    <div>Medical Assistance</div>
+    <div>Food Distribution</div>
+    <div>Event Coordination</div>
+    <div>Online Volunteering</div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+  <h3>Join Our Volunteer Community</h3>
+
+  <form id="volunteerForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="text" placeholder="Phone Number" required>
+
+    <select required>
+      <option value="">Area of Interest</option>
+      <option>Education</option>
+      <option>Medical</option>
+      <option>Food</option>
+    </select>
+
+    <select required>
+      <option value="">Availability</option>
+      <option>Weekdays</option>
+      <option>Weekends</option>
+    </select>
+
+    <button type="submit">Become a Volunteer</button>
+  </form>
+
+  <p id="msg"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <a href="#">About Us</a>
+    <a href="#">Our Programs</a>
+  <a href="#">Volunteer</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+  </div>
+  <p>© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+</footer>
+
+<script src="script.js">
+  document.getElementById("volunteerForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  document.getElementById("msg").innerHTML =
+    "Thank you! Our team will contact you soon.";
+});  
+</script>
+
+</body>
+</html>

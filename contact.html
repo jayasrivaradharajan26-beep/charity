@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HopeHands Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.menu li {
+  cursor: pointer;
+}
+
+.active {
+  font-weight: bold;
+  border-bottom: 2px solid #000;
+}
+
+.donate-btn {
+  background: #2b6df3;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+
+/* Contact Section */
+.contact {
+  text-align: center;
+  background: #fff;
+  padding: 30px;
+}
+
+.contact-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  padding: 12px 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+/* Support */
+.support {
+  text-align: center;
+  padding: 30px;
+  background: white;
+}
+
+.support-box {
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  margin: 5px;
+}
+
+.green { background: #e6f7ea; }
+.blue { background: #e6f0ff; }
+.red { background: #ffe6e6; }
+
+/* Footer */
+footer {
+  background: #eaeaea;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 10px;
+}  
+</style>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">HopeHands Foundation</div>
+  <ul class="menu">
+    <li>Home</li>
+    <li>About Us</li>
+    <li>Causes</li>
+    <li>Donate</li>
+    <li class="active">Contact</li>
+    <li><button class="donate-btn">Donate Now</button></li>
+  </ul>
+</nav>
+
+<!-- Contact Section -->
+<section class="contact">
+  <h2>Get in Touch With Us</h2>
+
+  <div class="contact-box">
+    <div class="card">📧 support@hopehands.org</div>
+    <div class="card">📞 +91 98765 43210</div>
+    <div class="card">📍 Chennai, India</div>
+  </div>
+</section>
+
+<!-- Map -->
+<section class="map">
+  <iframe 
+    src="images/map.png"
+    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+  </iframe>
+</section>
+
+<!-- Support Section -->
+<section class="support">
+  <h3>Support & Trust</h3>
+  <p>
+    We believe in transparency, trust, and people-powered change.
+    Every volunteer helps us move closer to a better future.
+  </p>
+
+  <div class="support-box">
+    <button class="btn green">Trusted by Volunteers</button>
+    <button class="btn blue">Community Support</button>
+    <button class="btn red">Making a Difference</button>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-menu">
+    <span>About Us</span>
+    <span>Our Programs</span>
+    <span>Volunteer</span>
+    <span>Donate</span>
+    <span>Contact</span>
+  </div>
+  <p>© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

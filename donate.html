@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Donate | HopeHands Foundation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+body{
+  background:#f7f7f7;
+  color:#333;
+}
+
+/* NAVBAR */
+header{
+  background:#fff;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.logo{
+  font-weight:bold;
+}
+nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:#333;
+}
+.nav-btn{
+  background:#1e3a8a;
+  color:#fff;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* MAIN */
+.container{
+  max-width:1100px;
+  margin:40px auto;
+  background:#fff;
+  padding:40px;
+  border-radius:10px;
+}
+
+.container h1{
+  margin-bottom:10px;
+}
+.container p{
+  color:#666;
+  margin-bottom:30px;
+}
+
+/* FORM */
+.form-group{
+  margin-bottom:20px;
+}
+input, select{
+  width:100%;
+  padding:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.amount-buttons{
+  display:flex;
+  gap:15px;
+  margin-bottom:15px;
+}
+.amount-buttons button{
+  padding:10px 20px;
+  border:1px solid #ccc;
+  background:#f3f3f3;
+  border-radius:6px;
+  cursor:pointer;
+}
+.amount-buttons button.active{
+  background:#1e3a8a;
+  color:#fff;
+}
+
+.donate-btn{
+  background:#1e3a8a;
+  color:#fff;
+  padding:12px 20px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.safe-text{
+  margin-top:10px;
+  font-size:13px;
+  color:#666;
+}
+
+/* FOOTER */
+footer{
+  margin-top:40px;
+  background:#e5e7eb;
+  padding:25px;
+  text-align:center;
+  font-size:14px;
+}
+footer a{
+  margin:0 10px;
+  color:#333;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">HopeHands Foundation</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Causes</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+    <button class="nav-btn">Donate Now</button>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Make a Difference Today</h1>
+  <p>Your generous donation will help us continue our mission to support communities in need.</p>
+
+  <h3>Donor Information</h3>
+
+  <div class="form-group">
+    <input type="text" placeholder="Name">
+  </div>
+  <div class="form-group">
+    <input type="email" placeholder="Email">
+  </div>
+  <div class="form-group">
+    <input type="text" placeholder="Address">
+  </div>
+
+  <h3>Select Donation Amount</h3>
+
+  <div class="amount-buttons">
+    <button onclick="selectAmount(this)">₹500</button>
+    <button onclick="selectAmount(this)">₹1000</button>
+    <button onclick="selectAmount(this)">₹2000</button>
+    <button onclick="customAmount()">Custom</button>
+  </div>
+
+  <div class="form-group">
+    <select>
+      <option>Select a Cause</option>
+      <option>Healthcare for Children</option>
+      <option>Education for All</option>
+      <option>Poverty Relief</option>
+      <option>Environmental Sustainability</option>
+    </select>
+  </div>
+
+  <button class="donate-btn">Donate Securely</button>
+  <p class="safe-text">Your donation is safe with us. We use secure payment processing.</p>
+</div>
+
+<footer>
+  <a href="#">About Us</a>
+  <a href="#">Contact</a>
+  <a href="#">Privacy Policy</a>
+  <a href="#">Terms of Service</a>
+  <p>© 2024 HopeHands Foundation. All rights reserved.</p>
+</footer>
+
+<script>
+function selectAmount(btn){
+  document.querySelectorAll('.amount-buttons button')
+    .forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function customAmount(){
+  let amt = prompt("Enter custom amount");
+  if(amt){
+    alert("Custom Amount: ₹" + amt);
+  }
+}
+</script>
+
+</body>
+</html>
